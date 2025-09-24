@@ -1,0 +1,11 @@
+const db = require("../database/banco.db")
+const express = require("express")
+const router = express.Router();
+
+
+
+router.get("/:id", (req, res)=>{
+    res.json
+})
+
+

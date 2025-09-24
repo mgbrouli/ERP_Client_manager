@@ -1,0 +1,16 @@
+{
+  "name": "sys-tec",
+  "version": "1.0.0",
+  "description": "Sistema prototipo de gerenciamento de loja",
+  "main": "index.js",
+  "scripts": {
+    "test": "run"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  }
+}
